@@ -11,7 +11,7 @@
 {
     "id": 2,
     "title": "Футболка Guess x Von Dutch Oversize",
-    "price": 2900,
+    "price": 1750,
     "category": "Топи",
     "collection": "converse",
     "image": "СЮДИ_НАЗВУ_ФОТО_ФУТБОЛКИ.jpg",
@@ -20,7 +20,7 @@
   {
     "id": 3,
     "title": "Неоновий сет Acid Rave (Топ + Спідниця)",
-    "price": 3400,
+    "price": 2450,
     "category": "Спідниці",
     "collection": "neon",
     "image": "860ae6790e822e89355459153aaca60a.jpg",
@@ -29,7 +29,7 @@
   {
     "id": 4,
     "title": "Топ Neon Fishnet Longsleeve",
-    "price": 1750,
+    "price": 650,
     "category": "Топи",
     "collection": "neon",
     "image": "743ce06b1c058f6172dd104cab3f1ce3.jpg",
@@ -37,17 +37,17 @@
   },
   {
     "id": 5,
-    "title": "Майка Girls Print Y2K White",
-    "price": 1650,
+    "title": "Майка Girls Print White",
+    "price": 1250,
     "category": "Топи",
     "collection": "midnight",
-    "image": "СЮДИ_НАЗВУ_ФОТО_БІЛОЇ_МАЙКИ.jpg",
-    "desc": "Біла приталена майка з ретро-принтом для гранж-образів."
+    "image": "90b2d8a6faf2c45337ea1c6330e9fb1b.jpg",
+    "desc": "Біла приталена майка з принтом для гранж-образів."
   },
   {
     "id": 6,
     "title": "Мініспідниця Midnight Grunge Belt",
-    "price": 2650,
+    "price": 2150,
     "category": "Спідниці",
     "collection": "midnight",
     "image": "СЮДИ_НАЗВУ_ФОТО_МІНІСПІДНИЦІ.jpg",
@@ -56,7 +56,7 @@
   {
     "id": 7,
     "title": "Кардиган Lace-Up Sleeve Black",
-    "price": 3100,
+    "price": 2250,
     "category": "Верхній одяг",
     "collection": "midnight",
     "image": "СЮДИ_НАЗВУ_ФОТО_КАРДИГАНА.jpg",
@@ -65,7 +65,7 @@
   {
     "id": 8,
     "title": "Кепка Trucker Lime Flame",
-    "price": 1950,
+    "price": 850,
     "category": "Аксесуари",
     "collection": "converse",
     "image": "3b49b6e27b3a15cc18130f5d046b7a8d.jpg",
