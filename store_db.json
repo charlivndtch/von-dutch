@@ -1,7 +1,7 @@
 [
  {
     "id": 1,
-    "title": "Кеди Converse x Von Dutch High",
+    "title": "Кеди Converse x Von Dutch ",
     "price": 4500,
     "category": "Взуття",
     "collection": "converse",
@@ -13,7 +13,7 @@
     "title": "Футболка Guess x Von Dutch Oversize",
     "price": 1750,
     "category": "Топи",
-    "collection": "converse",
+    "collection": "guess",
     "image": "b46a44f9c7ef2a5a33f3d92978e74354.jpg",
     "desc": "Культовий принт у стилі кліпу Guess з вінтажним кроєм."
   },
@@ -64,11 +64,11 @@
   },
   {
     "id": 8,
-    "title": "Кепка Trucker Lime Flame",
+    "title": "Кепка Charli",
     "price": 850,
     "category": "Аксесуари",
-    "collection": "converse",
+    "collection": "guess",
     "image": "3b49b6e27b3a15cc18130f5d046b7a8d.jpg",
-    "desc": "Культова сітчаста кепка Von Dutch з вишивкою."
+    "desc": "Культова сітчаста кепка Charli з вишивкою."
   }
 ]
