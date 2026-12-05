@@ -11,7 +11,8 @@
 {
     "id": 2,
     "title": "Футболка Guess x Von Dutch Oversize",
-    "price": 1750,
+    "price": 1785,
+    "discount": 30,
     "category": "Топи",
     "collection": "guess",
     "image": "b46a44f9c7ef2a5a33f3d92978e74354.jpg",
@@ -65,7 +66,8 @@
   {
     "id": 8,
     "title": "Кепка Charli",
-    "price": 850,
+    "price": 750,
+    "discount": 20,
     "category": "Аксесуари",
     "collection": "guess",
     "image": "3b49b6e27b3a15cc18130f5d046b7a8d.jpg",
