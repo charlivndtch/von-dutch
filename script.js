@@ -53,11 +53,19 @@ function renderProducts(productsList, containerId = 'products-container') {
   }
 
   productsList.forEach(product => {
+    const discountBadge =
+      product.discount && Number(product.discount) > 0
+        ? `<span class="discount-badge">-${product.discount}%</span>`
+        : '';
+
     const card = document.createElement('div');
     card.className = 'product-card';
     card.innerHTML = `
       <div>
-        <img src="${product.image}" alt="${product.title}" class="mb-3">
+        <div class="product-img-box mb-3">
+          <img src="${product.image}" alt="${product.title}">
+          ${discountBadge}
+        </div>
         <h5 class="fw-bold fs-6">${product.title}</h5>
       </div>
       <div>
